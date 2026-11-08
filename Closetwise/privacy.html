@@ -62,7 +62,7 @@
 <div class="container">
     <h1>Closetwise Privacy Policy</h1>
 
-    <p>Last Updated: October 2026</p>
+    <p>Last Updated: November 2026</p>
 
     <p><strong>Closetwise</strong> ("the App") is a digital wardrobe. You photograph your clothes, the App builds your closet, suggests outfits from it for the weather and your plans, and helps you decide before you buy something new. This Privacy Policy explains what data the App uses, where it is stored, what leaves your device and how you stay in control.</p>
 
@@ -70,7 +70,7 @@
     <ul>
         <li><strong>Your closet stays yours.</strong> Your photos, pieces, outfits, wear log, trips and Buy Checks are stored on your iPhone and, if iCloud is on, in your own private iCloud. We have no server that stores them and we cannot see them.</li>
         <li><strong>No account.</strong> The App never asks you to sign up and does not know your name or e-mail address.</li>
-        <li><strong>Optional AI tagging.</strong> Only if you turn on "Smarter tagging", cut-out photos of clothes (never your face) are sent to Google Gemini to be tagged (Section 3).</li>
+        <li><strong>Analysed on your iPhone.</strong> Tagging, outfits and Buy Checks are worked out on your device; your photos are never uploaded for analysis (Section 3).</li>
         <li><strong>No ads, no tracking, never sold.</strong></li>
     </ul>
 
@@ -82,13 +82,11 @@
         <li><strong>Usage Counts:</strong> To apply the free limits, the App keeps a few counters (for example Buy Checks used this month) in your iCloud key-value storage. They contain no content.</li>
     </ul>
 
-    <h2>3. Optional Smarter Tagging and AI</h2>
-    <p>The App tags your clothes and builds outfits on your device. You can choose to let an AI model add more detailed tags. The App asks you before anything is sent, and you can change your choice anytime in Settings → Smarter tagging with Google Gemini.</p>
+    <h2>3. On-Device Intelligence</h2>
+    <p>Everything the App works out about your clothes happens on your iPhone. Your photos and closet are never sent to an AI service or to us.</p>
     <ul>
-        <li><strong>If You Allow It:</strong> The App sends small (512-pixel) cut-out images of single pieces of clothing to be tagged, product images and titles you share for a Buy Check, and, for photos of you wearing clothes taken in a mirror, the photo with your face blurred on your device so the AI can find the pieces in it. For outfit suggestions on devices without on-device Apple Intelligence, it sends text only: the tags of candidate pieces, the weather and the kind of occasion (for example "work"), never the title of a calendar event.</li>
-        <li><strong>Who Processes It:</strong> Google's Gemini models, through Firebase AI Logic, using the Gemini Developer API. <strong>Google may use content sent through this service, and the answers, to provide, improve and develop its products and services, and human reviewers may read it</strong>, under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. No account identifier is sent with these requests.</li>
-        <li><strong>If You Choose "Keep Everything on Device":</strong> Nothing is sent to Google. Tagging, outfits and Buy Checks still work on your device.</li>
-        <li><strong>On-Device Apple Intelligence:</strong> On supported iPhones the App can use Apple's on-device language model to choose and explain outfits. This happens entirely on your device.</li>
+        <li><strong>Tagging and Buy Checks:</strong> Cutting out pieces, recognising their category and colour, finding similar pieces and the Buy Check result are computed on your device with Apple's Vision framework and the App's own rules.</li>
+        <li><strong>On-Device Apple Intelligence:</strong> On supported iPhones the App can use Apple's on-device language model to choose and explain outfits. This happens entirely on your device. On other iPhones the App uses its own rule-based suggestions.</li>
     </ul>
 
     <h2>4. Location, Weather and Calendar</h2>
@@ -102,7 +100,7 @@
     <ul>
         <li><strong>Product Links:</strong> When you share a product link, your device fetches the page's title and preview image (like a link preview in Messages). The link is saved with your Buy Check on your device and in your iCloud; it is not sent to us. The App does not track what you shop for and contains no shopping or affiliate links.</li>
         <li><strong>Share Extension:</strong> Buy Checks made from the share sheet are computed on your device and saved in the App's private storage on your device until the App opens.</li>
-        <li><strong>Widgets and Notifications:</strong> Widgets show today's outfit from a summary stored on your device. Reminders (morning outfit, evening log, waiting items, weekly summary, trips) are created on your device; we do not run a push server.</li>
+        <li><strong>Widgets and Notifications:</strong> Widgets show today's outfit from a summary stored on your device. Reminders (morning outfit, waiting items, trips) are created on your device; we do not run a push server.</li>
     </ul>
 
     <h2>6. Analytics and Crash Reports</h2>
@@ -115,8 +113,6 @@
     <ul>
         <li><strong>Apple iCloud (CloudKit):</strong> Stores and syncs your closet in your private iCloud (Section 2).</li>
         <li><strong>Apple WeatherKit:</strong> Weather forecasts (Section 4).</li>
-        <li><strong>Google Gemini via Firebase AI Logic:</strong> Optional smarter tagging (Section 3).</li>
-        <li><strong>Firebase App Check (with Apple App Attest):</strong> Confirms that AI requests come from the genuine App on a real device. It uses device attestation, not personal information.</li>
         <li><strong>Firebase Remote Config:</strong> Delivers settings such as free limits without an app update.</li>
         <li><strong>Firebase Analytics and Crashlytics (Google):</strong> Usage events and crash reports (Section 6).</li>
         <li><strong>RevenueCat:</strong> Subscription and purchase verification (Section 7).</li>
@@ -137,19 +133,18 @@
         <li><strong>Export:</strong> Settings → Export my closet gives you your photos and a list of your pieces as a file.</li>
         <li>Deleting the App removes the data on that device; data in your iCloud can also be removed in iOS Settings → [your name] → iCloud → Manage Storage.</li>
         <li>Analytics data is kept for a limited period, no longer than 14 months.</li>
-        <li>Content sent to Google for tagging is kept according to Google's terms for the Gemini API (Section 3).</li>
     </ul>
 
     <h2>11. Data Security</h2>
     <p>Data travels over encrypted connections (HTTPS). Data on your device is protected by iOS app sandboxing and device encryption, and data in iCloud is protected by Apple. We recommend protecting your device with a passcode or biometric lock.</p>
 
     <h2>12. Children's Privacy</h2>
-    <p>The App is not directed at children and is meant for users aged 18 and over. We do not knowingly collect information from children. If you believe a child has used the optional AI tagging, please contact us.</p>
+    <p>The App is not directed at children and is meant for users aged 18 and over. We do not knowingly collect information from children. If you believe a child has used the App, please contact us.</p>
 
     <h2>13. Your Rights and Control</h2>
     <ul>
         <li>You can edit or delete any piece, outfit, log, trip or Buy Check in the App, and delete everything in Settings → Delete all data.</li>
-        <li>You can turn smarter tagging off at any time, and turn off camera, location, calendar and notification access in iOS Settings.</li>
+        <li>You can turn off camera, location, calendar and notification access at any time in iOS Settings.</li>
         <li>Depending on where you live (for example Türkiye under KVKK, Brazil under LGPD, Mexico, or California), you may have the right to access, correct, delete or transfer your personal data, or to object to its processing. Because your closet is stored in your own iCloud, you can do most of this directly in the App. For anything else, contact us at the e-mail address below.</li>
     </ul>
 
