@@ -65,41 +65,68 @@
 
 <div class="container">
     <h1>PetCalm Privacy Policy</h1>
-    
-    <p>At <strong>PetCalm</strong> ("the App"), we are committed to protecting your privacy. This Privacy Policy explains how we handle your data, with a specific focus on your audio data and voice recordings.</p>
+    <p><em>Last updated: November 20, 2026 (PetCalm 2.0)</em></p>
 
-    <h2>1. Microphone Usage & Audio Privacy</h2>
-    <p>The core functionality of the App requires access to your device's microphone to detect your pet's sounds (e.g., barking). We value your privacy and adhere to a strict <span class="highlight">"On-Device Processing"</span> policy:</p>
+    <p>This policy explains what <strong>PetCalm</strong> ("the App", "we") collects, why, where it is stored and who can see it. PetCalm has two parts: <strong>Home Alone listening</strong>, which calms your pet with your voice while you're out, and <strong>shared care</strong>, which lets the people in your home log and see your pets' daily care together.</p>
+
+    <h2>1. Microphone and listening</h2>
     <ul>
-        <li><strong>Real-Time Analysis:</strong> The microphone is used solely to listen for specific sound patterns in real-time. This processing happens entirely on your device using Apple's SoundAnalysis framework or similar on-device technologies.</li>
-        <li><strong>No Cloud Uploads:</strong> The audio captured by the microphone is <strong>never</strong> transmitted to, uploaded to, or stored on any external servers. We do not listen to, view, or share your live environment audio.</li>
-        <li><strong>Immediate Discard:</strong> Once the audio is analyzed for a trigger event, the data is immediately discarded from memory.</li>
+        <li><strong>On-device only.</strong> While listening is on, the microphone is analysed in real time on your device (Apple's on-device sound recognition) to recognise sounds such as barking or meowing.</li>
+        <li><strong>Never uploaded.</strong> Live audio is not recorded, transmitted, uploaded or stored by us, and we never listen to it.</li>
+        <li>What the App keeps is a list of recognised sounds and responses (for example "Dog barking, 9:35") on your device, and, since 2.0, a summary of each finished listening session (duration and number of sounds) in your home's shared history.</li>
     </ul>
 
-    <h2>2. User Recordings & Local Storage</h2>
-    <p>The App allows you to record your own voice to be played back to your pet automatically.</p>
+    <h2>2. Your voice recordings</h2>
+    <p>Calming messages you record are stored on your device and in your own private iCloud (Apple's CloudKit private database), so they survive a reinstall. Only your Apple ID can access them; we cannot. You can delete them in the App at any time.</p>
+
+    <h2>3. Your account</h2>
     <ul>
-        <li><strong>Local Storage Only:</strong> Your voice recordings are stored locally within the App’s sandbox on your device. These files are accessible only by the App and are not shared with any third parties or uploaded to any cloud storage managed by us.</li>
-        <li><strong>User Control:</strong> You maintain full control over these recordings and can delete or re-record them at any time through the App's interface.</li>
+        <li>The App opens on an anonymous guest account (Firebase Authentication). No name, e-mail or phone number is needed.</li>
+        <li>You can choose to <strong>Sign in with Apple</strong>. Apple then shares your name and an e-mail address (which can be a private relay address) with us. We use them only to identify your account.</li>
     </ul>
 
-    <h2>3. Third-Party Services (Analytics Only)</h2>
-    <p>We do not use any third-party advertising services. We may use limited analytics services solely for the purpose of improving app stability:</p>
+    <h2>4. Shared care (your "home")</h2>
+    <p>Each account has a home. What you add to it is stored in Google Firebase (Cloud Firestore) so that everyone in the same home sees the same data:</p>
     <ul>
-        <li><strong>Firebase (Google):</strong> Used strictly for crash reporting (Crashlytics) and anonymous usage analytics to help us identify and fix bugs. This service <strong>does not have access</strong> to your microphone or voice recordings.</li>
+        <li>the name you give yourself for the home (for example "Emma"), and your role (owner, family member, caregiver);</li>
+        <li>pet profiles (name, species, optional birthday, vet name and phone, care notes);</li>
+        <li>routines (meals, walks, medication with the dose text you enter, litter, grooming) and their times;</li>
+        <li>care entries (what was done, when, by whom) and notes or observations you add (for example appetite or weight);</li>
+        <li>invite codes, which expire after 7 days or when revoked.</li>
+    </ul>
+    <p><strong>Who can see it:</strong> only the members of that home. A person joins only with an invite code that a family member created. Family members can remove people; anyone can leave. A caregiver sees the plan and history and can log care. We do not use this data for advertising and do not sell or share it.</p>
+    <p>PetCalm does not give medical advice. Medication names and doses are what you type, as your vet prescribed.</p>
+
+    <h2>5. Other services we use</h2>
+    <ul>
+        <li><strong>Firebase (Google):</strong> Authentication, Cloud Firestore (account and home data), Analytics (how the App is used, linked to your account id), Crashlytics (crash reports), Remote Config and Cloud Messaging (a device token, used only if you turn on alerts).</li>
+        <li><strong>RevenueCat:</strong> manages PetCalm Pro subscriptions and receives your purchase history and account id. Payments are processed by Apple; we never see card details.</li>
+        <li><strong>Apple:</strong> Sign in with Apple, iCloud (your recordings), in-app purchases.</li>
+    </ul>
+    <p>We do not use advertising SDKs and we do not track you across other companies' apps or websites.</p>
+
+    <h2>6. Feedback</h2>
+    <p>If you send feedback in the App, we receive your message, your account id, the App and iOS version and the device model, to reply and fix issues.</p>
+
+    <h2>7. Keeping and deleting your data</h2>
+    <ul>
+        <li>We keep your data while your account exists.</li>
+        <li><strong>Delete Account</strong> (Profile) deletes your account, your listening data, your device registrations and your profile. You leave your home: if others are still in it, the home and its shared history stay with them and ownership passes to another member; if you were the last member, the home and everything in it are deleted.</li>
+        <li>Leaving a home removes you from it; entries you logged stay in that home's history so the others keep an accurate record.</li>
+        <li>To ask for a copy or deletion of your data, e-mail us (below).</li>
     </ul>
 
-    <h2>4. Data Security</h2>
-    <p>We prioritize the security of your local data. Since your voice recordings and audio processing remain on your device, they are protected by the standard security protocols of the iOS operating system.</p>
+    <h2>8. Security</h2>
+    <p>Data is encrypted in transit (TLS) and at rest by Google and Apple. Access rules on our database allow each account to read and write only its own data and the data of the homes it belongs to.</p>
 
-    <h2>5. Children’s Privacy</h2>
-    <p>The App does not knowingly collect personal information from children under the age of 13. Given our offline-first approach for audio, no child's voice data is collected or transmitted by us.</p>
+    <h2>9. Children</h2>
+    <p>PetCalm is not directed at children under 13 and we do not knowingly collect their personal information. A child can be part of a family's home only if an adult invites them, and only the name the family enters is stored.</p>
 
-    <h2>6. Changes to This Policy</h2>
-    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+    <h2>10. Changes to this policy</h2>
+    <p>We will post any changes on this page and update the date at the top.</p>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions regarding this Privacy Policy, please contact us at:</p>
+    <h2>11. Contact us</h2>
+    <p>Questions or requests about your data:</p>
     <div class="contact-info">
         <strong>Email:</strong> <a href="mailto:ozkan6624@gmail.com">ozkan6624@gmail.com</a>
     </div>
