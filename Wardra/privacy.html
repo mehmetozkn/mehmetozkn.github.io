@@ -62,7 +62,7 @@
 <div class="container">
     <h1>Wardra Privacy Policy</h1>
 
-    <p>Last Updated: November 2026</p>
+    <p>Last Updated: December 2026</p>
 
     <p><strong>Wardra</strong> ("the App") is a digital wardrobe. You photograph your clothes, the App builds your closet, suggests outfits from it for the weather and your plans, and helps you decide before you buy something new. This Privacy Policy explains what data the App uses, where it is stored, what leaves your device and how you stay in control.</p>
 
@@ -71,6 +71,7 @@
         <li><strong>Your closet stays yours.</strong> Your photos, pieces, outfits, wear log, trips and Buy Checks are stored on your iPhone and, if iCloud is on, in your own private iCloud. We have no server that stores them and we cannot see them.</li>
         <li><strong>No account.</strong> The App never asks you to sign up and does not know your name or e-mail address.</li>
         <li><strong>Analysed on your iPhone.</strong> Tagging, outfits and Buy Checks are worked out on your device; your photos are never uploaded for analysis (Section 3).</li>
+        <li><strong>One optional exception.</strong> Only if you use "See it on a model" (Wardra Pro), the cut-out photos of that outfit's pieces are sent to be drawn on a ready-made AI model. They are not stored, and you never upload a photo of yourself (Section 3).</li>
         <li><strong>No ads, no tracking, never sold.</strong></li>
     </ul>
 
@@ -82,11 +83,18 @@
         <li><strong>Usage Counts:</strong> To apply the free limits, the App keeps a few counters (for example Buy Checks used this month) in your iCloud key-value storage. They contain no content.</li>
     </ul>
 
-    <h2>3. On-Device Intelligence</h2>
-    <p>Everything the App works out about your clothes happens on your iPhone. Your photos and closet are never sent to an AI service or to us.</p>
+    <h2>3. On-Device Intelligence, and "See it on a Model"</h2>
+    <p>Everything the App works out about your clothes happens on your iPhone. Your photos and closet are never sent to an AI service or to us, with the single optional exception described at the end of this section.</p>
     <ul>
         <li><strong>Tagging and Buy Checks:</strong> Cutting out pieces, recognising their category and colour, finding similar pieces and the Buy Check result are computed on your device with Apple's Vision framework and the App's own rules.</li>
         <li><strong>On-Device Apple Intelligence:</strong> On supported iPhones the App can use Apple's on-device language model to choose and explain outfits. This happens entirely on your device. On other iPhones the App uses its own rule-based suggestions.</li>
+    </ul>
+    <p><strong>See it on a Model (optional, Wardra Pro).</strong> This feature shows an outfit worn by a ready-made, AI-generated model. The models are not real people, and the App never asks for or accepts a photo of you. It runs only when you tap "Dress the model" or "Create model":</p>
+    <ul>
+        <li><strong>What Is Sent:</strong> The background-removed photos of the pieces in that outfit (resized, with no location or other photo metadata), a short label for each piece (for example "Cream knit (top)"), the model you chose, the anonymous purchase identifier described in Section 7 and the date. For "Create model", only the options you pick (gender, age range, build, skin tone, hair, beard).</li>
+        <li><strong>Where It Goes:</strong> To our server (Google Firebase Cloud Functions), which checks your Wardra Pro status with RevenueCat and passes the request to Google's Gemini API to draw the image. The finished image is sent back and kept only on your device.</li>
+        <li><strong>What Is Not Kept:</strong> We do not store your piece photos or labels; they are used only to make the image. Google processes them under its Gemini API terms for paid services, which do not allow using them to train Google's models; Google may keep request logs for a limited time solely to detect abuse.</li>
+        <li><strong>What We Keep:</strong> Linked only to a one-way-hashed version of your anonymous purchase identifier: how many try-ons you used today and how many bought try-ons and models you have used, so the daily limit and your purchases work; and any custom models you create (the generated model image and the options you picked), so you can use them again. No closet data, name or contact details.</li>
     </ul>
 
     <h2>4. Location, Weather and Calendar</h2>
@@ -107,20 +115,22 @@
     <p>Firebase Analytics and Crashlytics help us understand how the App is used and fix bugs. They record usage events (for example screens viewed, how many pieces were added, whether a Buy Check said buy, wait or skip, whether a purchase was started), crash reports, a random app instance identifier and general device information. They never receive your photos, brands, product names, links, notes, calendar events, city or exact prices (prices only as a broad range, such as "25–60").</p>
 
     <h2>7. Subscriptions and Payment Information</h2>
-    <p>The App offers an optional subscription (Wardra Pro) and a one-time lifetime purchase. All payments take place through the Apple App Store; your card and billing details are handled solely by Apple and we never see them. RevenueCat verifies your purchase using an anonymous identifier and your App Store purchase records.</p>
+    <p>The App offers an optional subscription (Wardra Pro), a one-time lifetime purchase and, inside "See it on a Model", optional one-time purchases (more try-ons, a new model). All payments take place through the Apple App Store; your card and billing details are handled solely by Apple and we never see them. RevenueCat verifies your purchase using an anonymous identifier and your App Store purchase records.</p>
 
     <h2>8. Third-Party Services</h2>
     <ul>
         <li><strong>Apple iCloud (CloudKit):</strong> Stores and syncs your closet in your private iCloud (Section 2).</li>
         <li><strong>Apple WeatherKit:</strong> Weather forecasts (Section 4).</li>
         <li><strong>Firebase Remote Config:</strong> Delivers settings such as free limits without an app update.</li>
+        <li><strong>Firebase Cloud Functions and Cloud Firestore (Google):</strong> Run "See it on a Model" and keep its usage counts and custom models (Section 3).</li>
+        <li><strong>Google Gemini API:</strong> Draws the "See it on a Model" images from the piece photos you send (Section 3).</li>
         <li><strong>Firebase Analytics and Crashlytics (Google):</strong> Usage events and crash reports (Section 6).</li>
         <li><strong>RevenueCat:</strong> Subscription and purchase verification (Section 7).</li>
     </ul>
 
     <h2>9. What We Do Not Do</h2>
     <ul>
-        <li>We do not store your closet on our own servers and cannot access it.</li>
+        <li>We do not store your closet on our own servers and cannot access it. The only data our server keeps is the "See it on a Model" usage counts and custom models described in Section 3.</li>
         <li>We do not collect your name, e-mail address, contacts or precise location.</li>
         <li>We do not show third-party ads or track you across other companies' apps or websites.</li>
         <li>We do not sell or rent personal information.</li>
@@ -133,6 +143,7 @@
         <li><strong>Export:</strong> Settings → Export my closet gives you your photos and a list of your pieces as a file.</li>
         <li>Deleting the App removes the data on that device; data in your iCloud can also be removed in iOS Settings → [your name] → iCloud → Manage Storage.</li>
         <li>Analytics data is kept for a limited period, no longer than 14 months.</li>
+        <li><strong>"See it on a Model":</strong> Daily usage counts are replaced every day. Purchase counts and custom models are kept while you may still use them; to have them deleted, e-mail us (Section 15) and we will remove them. They are linked only to an anonymous identifier, not to you.</li>
     </ul>
 
     <h2>11. Data Security</h2>
