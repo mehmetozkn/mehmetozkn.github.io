@@ -63,7 +63,7 @@
     <h1>BounceMage Privacy Policy</h1>
     <p><strong>Last Updated: December 2026</strong></p>
     <p>BounceMage ("the App") is a fantasy puzzle game in which a young wizard bounces magic orbs to break enemies and climb a dungeon tower. This Privacy Policy explains what data the App uses and how you stay in control.</p>
-    <p><strong>In short:</strong> BounceMage has no account and no advertising. Your game progress stays on your device. The App uses Google Firebase for anonymous game analytics (which you can turn off in the game) and to receive game settings such as update notices and balance values. Purchases are handled entirely by Apple.</p>
+    <p><strong>In short:</strong> BounceMage has no account and no advertising. Your game progress stays on your device. The App uses Google Firebase for anonymous game analytics (which you can turn off in the game) and to receive game settings such as update notices and balance values. Payments are handled entirely by Apple; from version 1.1, purchases are validated by RevenueCat under a random identifier.</p>
     <h2>1. Game Progress Stored on Your Device</h2>
     <p>To let you continue where you left off, the App saves on your device:</p>
     <ul>
@@ -72,7 +72,7 @@
         <li>records of completed purchases (Apple transaction identifiers) so that a purchase is delivered only once;</li>
         <li>your settings, such as sound.</li>
     </ul>
-    <p>This data is stored only on your device. It is not uploaded anywhere, and we do not run our own server or database for BounceMage.</p>
+    <p>This data is stored only on your device, except for the purchase information described in section 5. We do not run our own server or database for BounceMage.</p>
 
     <h2>2. Anonymous Game Analytics (Firebase Analytics)</h2>
     <p>To understand which floors are too hard or too easy and to improve the game, the App uses Google Firebase Analytics. It collects:</p>
@@ -89,29 +89,31 @@
     <h2>4. Data We Do Not Collect</h2>
     <ul>
         <li><strong>No Account:</strong> The App does not ask you to sign up or log in, and does not ask for your name, e-mail address or phone number.</li>
-        <li><strong>No Crash Reporting or Personal Profiles:</strong> The App does not include crash-reporting services and does not build a profile about you.</li>
+        <li><strong>No Crash Reporting or Personal Profiles:</strong> The App does not include crash-reporting services and does not build an advertising profile about you.</li>
         <li><strong>No Advertising or Tracking:</strong> The App contains no advertising, does not use the advertising identifier (IDFA), and does not track you across other companies' apps or websites.</li>
         <li><strong>No Location, Photos, Camera, Microphone or Contacts:</strong> The App does not request access to any of them.</li>
-        <li><strong>Never Sold:</strong> We do not collect personal information, so we never sell or share it.</li>
+        <li><strong>Never Sold:</strong> We never sell your data. It is processed only by the service providers listed in section 6.</li>
     </ul>
 
     <h2>5. Purchases &amp; Payment Information</h2>
     <p>BounceMage offers optional in-app purchases: gem packs, a one-time Starter Pack, a Piggy Bank and the Tower Fund.</p>
     <ul>
         <li><strong>Processed by Apple:</strong> All payments take place through the Apple App Store using Apple's StoreKit. Your card, billing and payment information is handled solely by Apple. We never see or store it.</li>
-        <li><strong>On-device verification:</strong> The App checks purchases with Apple directly on your device. No purchase data is sent to us.</li>
+        <li><strong>Validated by RevenueCat (version 1.1 and later):</strong> To validate and restore purchases, prevent fraud and see our sales, the App uses RevenueCat. It receives your BounceMage purchase history (product, price, currency, date and Apple transaction information), a random anonymous user identifier created for this installation, and basic technical information (device model, iOS and app version, language, country/region and IP address). It does not receive your name, e-mail address, Apple ID or card details. When you update from version 1.0, your earlier BounceMage purchases are also sent once.</li>
+        <li><strong>Version 1.0</strong> checks purchases with Apple directly on your device and does not use RevenueCat.</li>
     </ul>
 
     <h2>6. Third-Party Services</h2>
     <ul>
         <li>Apple (App Store, StoreKit): <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+        <li>RevenueCat (purchase validation and sales reporting, version 1.1 and later): <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
         <li>Google Firebase (Analytics, Remote Config): <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     </ul>
 
     <h2>7. Data Retention</h2>
     <ul>
         <li>Game progress and settings stay on your device until you delete the App.</li>
-        <li>Purchase records are kept by Apple according to its policies.</li>
+        <li>Purchase records are kept by Apple and, from version 1.1, by RevenueCat according to their policies.</li>
         <li>Firebase Analytics data is kept according to the Google Analytics data-retention setting (at most 14 months) and then deleted automatically.</li>
     </ul>
 
@@ -126,7 +128,7 @@
         <li>You can restore your one-time purchases at any time in the Shop → Restore Purchases.</li>
         <li>Deleting the App removes all BounceMage data stored on your device. One-time purchases stay linked to your Apple ID and can be restored; used gems cannot be restored.</li>
         <li>You can turn anonymous analytics off at any time in the game (How to Play → Anonymous analytics).</li>
-        <li>Analytics data is tied only to a random identifier, not to you, so we cannot look you up. If you would like your analytics data deleted, contact us at the e-mail address below; deleting the App also creates a new identifier on reinstall.</li>
+        <li>Analytics data is tied only to a random identifier, not to you, so we cannot look you up. If you would like your analytics or RevenueCat purchase data deleted, contact us at the e-mail address below; deleting the App also creates a new identifier on reinstall.</li>
     </ul>
 
     <h2>11. Changes to This Policy</h2>
